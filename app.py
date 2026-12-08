@@ -28,7 +28,7 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-st.markdown('<span class="name-title">CHITRA MURALI NAIR</span>', unsafe_allow_html=True)
+st.markdown('<span class="name-title">CHITRA NAIR</span>', unsafe_allow_html=True)
 
 
 st.markdown(
